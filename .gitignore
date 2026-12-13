@@ -11,3 +11,4 @@ ios/
 *.tsbuildinfo
 .DS_Store
 .verification/
+.roam-data/

@@ -4,12 +4,22 @@
     "slug": "roam-travel",
     "version": "1.0.0",
     "userInterfaceStyle": "automatic",
-    "android": {"package":"com.pdanulya.roam","blockedPermissions":["android.permission.RECORD_AUDIO"]},
-    "ios": {"bundleIdentifier":"com.pdanulya.roam"},
-    "plugins": ["expo-secure-store","expo-sqlite",["expo-image-picker",{
-      "photosPermission":"Choose a travel photo for your saved country.",
-      "cameraPermission":"Take a photo for your saved country.",
-      "microphonePermission":false
-    }]]
+    "android": {
+      "package": "com.pdanulya.roam",
+      "blockedPermissions": ["android.permission.RECORD_AUDIO"]
+    },
+    "ios": { "bundleIdentifier": "com.pdanulya.roam" },
+    "plugins": [
+      "expo-secure-store",
+      "expo-sqlite",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Choose a travel photo for your saved country.",
+          "cameraPermission": "Take a photo for your saved country.",
+          "microphonePermission": false
+        }
+      ]
+    ]
   }
 }
