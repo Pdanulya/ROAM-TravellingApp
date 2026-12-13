@@ -65,7 +65,7 @@ On a device, check invalid credentials, registration, network failure and retry,
 
 ## Screenshots to capture on device
 
-Capture Login, Home, Details, Favourites and the journal showing a saved note and photo. Use a non-personal test image. Add the five files to a screenshots directory and embed them here before submission.
+
 ![Login](<Screenshot 2026-12-13 211726.png>)
 ![Home](<Screenshot 2026-12-13 211740.png>)
 ![Favourites](<Screenshot 2026-12-13 211816.png>)
