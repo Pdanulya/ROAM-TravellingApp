@@ -1,0 +1,71 @@
+{
+  "name": "roam",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.ts",
+  "scripts": {
+    "accounts": "node --experimental-strip-types --env-file-if-exists=.env.accounts server/accounts.mts",
+    "accounts:preview": "npm run accounts -- --preview",
+    "start": "expo start",
+    "android": "expo start --android",
+    "lint": "eslint src App.tsx index.ts server",
+    "typecheck": "tsc --noEmit",
+    "test": "jest --runInBand",
+    "web": "expo start --web --localhost"
+  },
+  "jest": {
+    "transform": {
+      "^.+\\.tsx?$": [
+        "ts-jest",
+        {
+          "tsconfig": {
+            "module": "CommonJS",
+            "rootDir": ".",
+            "moduleResolution": "node",
+            "target": "ES2022",
+            "types": [
+              "jest"
+            ],
+            "isolatedModules": true,
+            "ignoreDeprecations": "6.0"
+          }
+        }
+      ]
+    },
+    "testEnvironment": "node",
+    "roots": [
+      "<rootDir>/src"
+    ]
+  },
+  "dependencies": {
+    "@expo/vector-icons": "15.1.1",
+    "@react-navigation/bottom-tabs": "7.7.3",
+    "@react-navigation/native": "7.2.2",
+    "@react-navigation/native-stack": "7.14.12",
+    "@reduxjs/toolkit": "2.12.0",
+    "expo": "57.0.26",
+    "expo-constants": "57.0.20",
+    "expo-file-system": "57.0.7",
+    "expo-font": "57.0.4",
+    "expo-image-picker": "57.0.20",
+    "expo-secure-store": "57.0.4",
+    "expo-sqlite": "57.0.3",
+    "react": "19.2.3",
+    "react-dom": "^19.2.3",
+    "react-native": "0.86.3",
+    "react-native-safe-area-context": "5.7.0",
+    "react-native-screens": "4.26.2",
+    "react-native-web": "^0.21.3",
+    "react-redux": "9.3.0"
+  },
+  "devDependencies": {
+    "@types/jest": "30.0.0",
+    "@types/react": "19.2.18",
+    "eslint": "9.39.5",
+    "eslint-config-expo": "57.0.2",
+    "jest": "30.5.0",
+    "prettier": "3.9.8",
+    "ts-jest": "29.4.0",
+    "typescript": "6.0.3"
+  }
+}
